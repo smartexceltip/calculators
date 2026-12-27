@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  무료 실무 계산기 15종 (돈아끼는총무) — 사이트맵
+  * 루트 주소 1개가 실제 검색 색인 대상 페이지입니다.
+  * #calc1 ~ #calc15 항목은 같은 페이지 안의 15개 계산기 섹션 안내용이며, 일부 검색엔진은 # 이후(프래그먼트)를 무시합니다.
+  * 배포 주소가 바뀌면 loc 의 https://smartexceltip.github.io/calculators 를 실제 주소로 치환하세요 (README_DEPLOY.md 「2. 도메인 치환」).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- 루트: 무료 실무 계산기 15종 통합 페이지 -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- 1. 최저시급·주휴수당 (탭 #calc1) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc1</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 2. 프리랜서 3.3% 원천징수 실수령액 (탭 #calc2) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc2</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 3. 여행 경비 N빵 자동 정산 (탭 #calc3) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc3</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 4. 카페·공방 메뉴 원가·마진 (탭 #calc4) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc4</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 5. 연봉 ↔ 월급 ↔ 일급 ↔ 시급 환산 (탭 #calc5) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc5</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 6. 퇴직금(평균임금·통상임금 비교) (탭 #calc6) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc6</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 7. 실업급여(구직급여) 모의 계산 (탭 #calc7) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc7</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 8. 적금·예금 세후 이자 (탭 #calc8) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc8</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 9. 전월세 전환율·월세↔전세 (탭 #calc9) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc9</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 10. 연말정산 신용카드 소득공제 (탭 #calc10) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc10</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 11. 배달앱 수수료·순수익 (탭 #calc11) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc11</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 12. 마진율·손익분기점(BEP) (탭 #calc12) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc12</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 13. 대출 원리금균등·원금균등·만기일시 상환 (탭 #calc13) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc13</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 14. 부동산 중개보수 상한요율 (탭 #calc14) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc14</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- 15. 연차 발생일수·연차수당 (탭 #calc15) -->
+  <url>
+    <loc>https://smartexceltip.github.io/calculators/#calc15</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
