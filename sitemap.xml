@@ -1,191 +1,189 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  무료 실무 계산기 25종 (돈아끼는총무) — 사이트맵
-  * 루트 주소 1개가 실제 검색 색인 대상 페이지입니다.
-  * #calc1 ~ #calc25 항목은 같은 페이지 안의 25개 계산기 섹션 안내용이며, 일부 검색엔진은 # 이후(프래그먼트)를 무시합니다.
-  * 배포 주소가 바뀌면 loc 의 https://smartexceltip.github.io/calculators 를 실제 주소로 치환하세요 (README_DEPLOY.md 「2. 도메인 치환」).
+  무료 실무 계산기 25종 (돈아끼는총무) — 사이트맵 (2027-01-01 금융기관 톤 리뉴얼 반영)
+  * 루트 URL 1개 + 계산기별 고유 주소(?c=슬러그) 25개 = 26 URL.
+  * #calc1~#calc25 해시 딥링크도 계속 동작하지만, 검색엔진이 읽을 수 있도록 ?c=슬러그 주소를 정식으로 등재합니다.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 루트: 무료 실무 계산기 25종 통합 페이지 -->
   <url>
     <loc>https://smartexceltip.github.io/calculators/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <!-- 1. 최저시급·주휴수당 (탭 #calc1) -->
+  <!-- 1. 최저시급·주휴수당 (?c=weekly-holiday-pay) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc1</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=weekly-holiday-pay</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 2. 프리랜서 3.3% 원천징수 실수령액 (탭 #calc2) -->
+  <!-- 2. 3.3% 실수령액 (?c=freelancer-33-net) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc2</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=freelancer-33-net</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 3. 여행 경비 N빵 자동 정산 (탭 #calc3) -->
+  <!-- 3. 여행 N빵 정산 (?c=travel-expense-split) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc3</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=travel-expense-split</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 4. 카페·공방 메뉴 원가·마진 (탭 #calc4) -->
+  <!-- 4. 카페 원가·마진 (?c=cafe-menu-cost) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc4</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=cafe-menu-cost</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 5. 연봉 ↔ 월급 ↔ 일급 ↔ 시급 환산 (탭 #calc5) -->
+  <!-- 5. 연봉·시급 환산 (?c=salary-hourly-converter) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc5</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=salary-hourly-converter</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 6. 퇴직금(평균임금·통상임금 비교) (탭 #calc6) -->
+  <!-- 6. 퇴직금 (?c=severance-pay) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc6</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=severance-pay</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 7. 실업급여(구직급여) 모의 계산 (탭 #calc7) -->
+  <!-- 7. 실업급여 (?c=unemployment-benefit) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc7</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=unemployment-benefit</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 8. 적금·예금 세후 이자 (탭 #calc8) -->
+  <!-- 8. 예·적금 이자 (?c=savings-interest) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc8</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=savings-interest</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 9. 전월세 전환율·월세↔전세 (탭 #calc9) -->
+  <!-- 9. 전월세 전환 (?c=rent-conversion) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc9</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=rent-conversion</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 10. 연말정산 신용카드 소득공제 (탭 #calc10) -->
+  <!-- 10. 연말정산 카드공제 (?c=yearend-card-deduction) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc10</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=yearend-card-deduction</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 11. 배달앱 수수료·순수익 (탭 #calc11) -->
+  <!-- 11. 배달앱 수수료 (?c=delivery-app-fee) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc11</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=delivery-app-fee</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 12. 마진율·손익분기점(BEP) (탭 #calc12) -->
+  <!-- 12. 손익분기점 BEP (?c=breakeven-point) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc12</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=breakeven-point</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 13. 대출 원리금균등·원금균등·만기일시 상환 (탭 #calc13) -->
+  <!-- 13. 대출 상환 (?c=loan-repayment) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc13</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=loan-repayment</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 14. 부동산 중개보수 상한요율 (탭 #calc14) -->
+  <!-- 14. 중개보수 (?c=brokerage-fee) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc14</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=brokerage-fee</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 15. 연차 발생일수·연차수당 (탭 #calc15) -->
+  <!-- 15. 연차·연차수당 (?c=annual-leave-pay) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc15</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=annual-leave-pay</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 16. 연봉 실수령액(4대보험·소득세) (탭 #calc16) -->
+  <!-- 16. 연봉 실수령액 (?c=salary-net-pay) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc16</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=salary-net-pay</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 17. 전세자금대출 이자 vs 월세 비교 (탭 #calc17) -->
+  <!-- 17. 전세대출 vs 월세 (?c=jeonse-loan-vs-monthly) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc17</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=jeonse-loan-vs-monthly</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 18. 부가가치세(VAT) 공급가액·합계 계산 (탭 #calc18) -->
+  <!-- 18. 부가가치세 VAT (?c=vat-calculator) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc18</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=vat-calculator</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 19. 오픈마켓 수수료·마진 (탭 #calc19) -->
+  <!-- 19. 오픈마켓 수수료·마진 (?c=marketplace-margin) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc19</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=marketplace-margin</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 20. 자동차 연비·유류비·카풀 N빵 (탭 #calc20) -->
+  <!-- 20. 연비·유류비 (?c=fuel-cost) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc20</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=fuel-cost</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 21. 월세 세액공제 vs 현금영수증 소득공제 비교 (탭 #calc21) -->
+  <!-- 21. 월세 세액공제 (?c=rent-tax-credit) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc21</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=rent-tax-credit</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 22. 종합소득세 단순경비율 vs 기준경비율 예상 세액 (탭 #calc22) -->
+  <!-- 22. 종합소득세 경비율 (?c=income-tax-expense-rate) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc22</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=income-tax-expense-rate</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 23. 부동산·오피스텔·상가 임대수익률 & 취득세 (탭 #calc23) -->
+  <!-- 23. 임대수익률·취득세 (?c=rental-yield-acquisition-tax) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc23</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=rental-yield-acquisition-tax</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 24. 4대보험 직장인 vs 지역가입자 월 부담액 비교 (탭 #calc24) -->
+  <!-- 24. 4대보험 비교 (?c=four-insurance-compare) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc24</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=four-insurance-compare</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
-  <!-- 25. 소상공인 인건비(주휴·4대보험 사업주 부담) & 메뉴 적정가 (탭 #calc25) -->
+  <!-- 25. 인건비·메뉴 적정가 (?c=employer-labor-cost) -->
   <url>
-    <loc>https://smartexceltip.github.io/calculators/#calc25</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://smartexceltip.github.io/calculators/?c=employer-labor-cost</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
 </urlset>
